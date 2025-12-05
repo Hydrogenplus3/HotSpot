@@ -1,0 +1,8 @@
+usage: hsconvert-data.pl -o <original flp> -c <converted flp> -p <power file> (or)
+       hsconvert-data.pl -o <original flp> -c <converted flp> -t <temp file>
+migrates power/temperature trace data for a floorplan converted by hsconvert-flp.pl
+prints output to stdout
+-o <original flp>  -- floorplan file used as input to hsconvert-flp.pl (eg: ev6.flp.orig)
+-c <converted flp> -- floorplan file containing the output of hsconvert-flp.pl (eg: ev6.flp)
+-p <power file>    -- input power trace file corresponding to <original flp> (eg: gcc.ptrace.orig)
+-t <temp file>     -- input temperature trace file corresponding to <original flp>

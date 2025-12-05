@@ -1,5 +1,6 @@
-#!/usr/bin/python3
+#!/usr/bin/env python3
 
+#原本的(!/usr/bin/python3)
 import subprocess
 import sys
 
